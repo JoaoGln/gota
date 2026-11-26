@@ -97,4 +97,4 @@ gota/
 
 ## Autor
 
-Seu nome aqui.
+João Gabriel Leite
